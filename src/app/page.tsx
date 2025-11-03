@@ -1,9 +1,9 @@
-'use client'
+"use client";
 
-import { useState, useEffect } from 'react'
-import { Button } from '@/components/ui/button'
-import { Card, CardContent } from '@/components/ui/card'
-import { Badge } from '@/components/ui/badge'
+import { useState, useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import {
   MessageCircle,
   Play,
@@ -20,21 +20,21 @@ import {
   PiggyBank,
   Gift,
   ArrowUpRight,
-  ExternalLink
-} from 'lucide-react'
+  ExternalLink,
+} from "lucide-react";
 
 import { BsWhatsapp } from "react-icons/bs";
 
 export default function ICLFinanceLanding() {
-  const [isLoaded, setIsLoaded] = useState(false)
-  const [currentYear, setCurrentYear] = useState(new Date().getFullYear())
+  const [isLoaded, setIsLoaded] = useState(false);
+  const [currentYear, setCurrentYear] = useState(new Date().getFullYear());
 
   useEffect(() => {
-    setIsLoaded(true)
-    setCurrentYear(new Date().getFullYear())
-  }, [])
+    setIsLoaded(true);
+    setCurrentYear(new Date().getFullYear());
+  }, []);
 
-  const whatsappUrl = "https://chat.whatsapp.com/HylRK3z0LaN63OHGM15XNE"
+  const whatsappUrl = "https://chat.whatsapp.com/HylRK3z0LaN63OHGM15XNE";
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-white to-amber-50 overflow-x-hidden font-sans">
@@ -47,7 +47,11 @@ export default function ICLFinanceLanding() {
 
       <div className="relative z-10">
         {/* Modern Hero Section */}
-        <section className={`relative px-4 py-12 sm:py-16 md:py-20 lg:py-32 transition-all duration-1000 transform ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+        <section
+          className={`relative px-4 py-12 sm:py-16 md:py-20 lg:py-32 transition-all duration-1000 transform ${
+            isLoaded ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+          }`}
+        >
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-6 sm:mb-8">
               <Badge className="bg-gradient-to-r from-emerald-600 to-green-600 text-white px-4 sm:px-6 py-2 sm:py-3 text-xs sm:text-sm font-semibold mb-4 sm:mb-6 shadow-lg hover:shadow-xl transition-all duration-300 inline-flex items-center">
@@ -67,8 +71,11 @@ export default function ICLFinanceLanding() {
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-600 mb-8 sm:mb-10 md:mb-12 max-w-4xl mx-auto leading-relaxed font-medium px-2 sm:px-4">
-              Start earning today with instant daily withdrawals to JazzCash & EasyPaisa.
-              <span className="block text-emerald-600 font-bold mt-2">No delays • No waiting • Guaranteed payments</span>
+              Start earning today with instant daily withdrawals to JazzCash &
+              EasyPaisa.
+              <span className="block text-emerald-600 font-bold mt-2">
+                No delays • No waiting • Guaranteed payments
+              </span>
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-stretch sm:items-center mb-8 sm:mb-10 md:mb-12 px-4 max-w-2xl mx-auto">
@@ -123,7 +130,11 @@ export default function ICLFinanceLanding() {
         </section>
 
         {/* Modern Video Section */}
-        <section className={`py-12 sm:py-16 md:py-20 px-4 transition-all duration-1000 delay-300 transform ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+        <section
+          className={`py-12 sm:py-16 md:py-20 px-4 transition-all duration-1000 delay-300 transform ${
+            isLoaded ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+          }`}
+        >
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-10 md:mb-12">
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 mb-4 sm:mb-6 px-2">
@@ -131,28 +142,34 @@ export default function ICLFinanceLanding() {
                 How ICL Finance Works
               </h2>
               <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-2">
-                Watch this quick tutorial to understand how you can start earning today
+                Watch this quick tutorial to understand how you can start
+                earning today
               </p>
             </div>
 
-            <Card className="shadow-2xl overflow-hidden border-0 bg-white/80 backdrop-blur-sm">
-              <CardContent className="p-0">
-                <div className="relative aspect-video bg-gradient-to-br from-emerald-100 via-green-50 to-amber-100 flex items-center justify-center group cursor-pointer">
-                  <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-all duration-300"></div>
-                  <div className="text-center p-4 sm:p-6 md:p-8 relative z-10">
-                    <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 bg-gradient-to-br from-emerald-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-2xl">
-                      <Play className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 text-white ml-1 sm:ml-2" />
-                    </div>
-                    <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">Watch Tutorial</h3>
-                    <p className="text-sm sm:text-base text-gray-600 font-medium">Learn the complete process in 2 minutes</p>
+            {/* Video Container - Optimized for vertical video */}
+            <div className="flex justify-center items-center">
+              <div className="w-full max-w-md sm:max-w-lg md:max-w-xl lg:max-w-2xl">
+                <div className="overflow-hidden border-0">
+                  <div className="p-0">
+                    <video
+                      className="w-full h-auto max-h-[70vh] md:max-h-[75vh] lg:max-h-[80vh] object-contain mx-auto"
+                      src="/ad-normal-quality.mp4"
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      controls
+                    />
                   </div>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </div>
 
             <div className="text-center mt-6 sm:mt-8 space-y-4 px-2">
               <p className="text-base sm:text-lg text-gray-700 font-medium">
-                After watching the video, click the button below to join our official community
+                After watching the video, click the button below to join our
+                official community
               </p>
               <Button
                 asChild
@@ -175,7 +192,11 @@ export default function ICLFinanceLanding() {
         </section>
 
         {/* Modern How It Works Section */}
-        <section className={`py-12 sm:py-16 md:py-20 px-4 bg-gradient-to-br from-emerald-50/50 to-white/50 backdrop-blur-sm transition-all duration-1000 delay-500 transform ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+        <section
+          className={`py-12 sm:py-16 md:py-20 px-4 bg-gradient-to-br from-emerald-50/50 to-white/50 backdrop-blur-sm transition-all duration-1000 delay-500 transform ${
+            isLoaded ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+          }`}
+        >
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-10 sm:mb-12 md:mb-16">
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 mb-4 sm:mb-6 px-2">
@@ -195,18 +216,23 @@ export default function ICLFinanceLanding() {
                   <CardContent className="p-6 sm:p-8 text-center h-full flex flex-col justify-between">
                     <div>
                       <div className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                        <span className="text-2xl sm:text-3xl font-black text-white">1</span>
+                        <span className="text-2xl sm:text-3xl font-black text-white">
+                          1
+                        </span>
                       </div>
                       <div className="mb-4">
                         <HandCoins className="w-10 h-10 sm:w-12 sm:h-12 mx-auto text-emerald-600 mb-3 sm:mb-4" />
                       </div>
-                      <h3 className="text-xl sm:text-2xl font-black text-gray-900 mb-3 sm:mb-4">Choose Investment Plan</h3>
+                      <h3 className="text-xl sm:text-2xl font-black text-gray-900 mb-3 sm:mb-4">
+                        Choose Investment Plan
+                      </h3>
                       <p className="text-sm sm:text-base text-gray-600 font-medium leading-relaxed">
-                        Select from our range of investment plans that suit your budget and earning goals
+                        Select from our range of investment plans that suit your
+                        budget and earning goals
                       </p>
                     </div>
                     <div className="mt-4 sm:mt-6 inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm sm:text-base">
-                      <span>Start from PKR 1,000</span>
+                      <span>Start from PKR 2,000</span>
                       <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
                     </div>
                   </CardContent>
@@ -220,14 +246,19 @@ export default function ICLFinanceLanding() {
                   <CardContent className="p-6 sm:p-8 text-center h-full flex flex-col justify-between">
                     <div>
                       <div className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                        <span className="text-2xl sm:text-3xl font-black text-white">2</span>
+                        <span className="text-2xl sm:text-3xl font-black text-white">
+                          2
+                        </span>
                       </div>
                       <div className="mb-4">
                         <PiggyBank className="w-10 h-10 sm:w-12 sm:h-12 mx-auto text-emerald-600 mb-3 sm:mb-4" />
                       </div>
-                      <h3 className="text-xl sm:text-2xl font-black text-gray-900 mb-3 sm:mb-4">Earn Daily Profits</h3>
+                      <h3 className="text-xl sm:text-2xl font-black text-gray-900 mb-3 sm:mb-4">
+                        Earn Daily Profits
+                      </h3>
                       <p className="text-sm sm:text-base text-gray-600 font-medium leading-relaxed">
-                        Watch your earnings grow every day with transparent profit tracking in your dashboard
+                        Watch your earnings grow every day with transparent
+                        profit tracking in your dashboard
                       </p>
                     </div>
                     <div className="mt-4 sm:mt-6 inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm sm:text-base">
@@ -245,14 +276,19 @@ export default function ICLFinanceLanding() {
                   <CardContent className="p-6 sm:p-8 text-center h-full flex flex-col justify-between">
                     <div>
                       <div className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                        <span className="text-2xl sm:text-3xl font-black text-white">3</span>
+                        <span className="text-2xl sm:text-3xl font-black text-white">
+                          3
+                        </span>
                       </div>
                       <div className="mb-4">
                         <Smartphone className="w-10 h-10 sm:w-12 sm:h-12 mx-auto text-emerald-600 mb-3 sm:mb-4" />
                       </div>
-                      <h3 className="text-xl sm:text-2xl font-black text-gray-900 mb-3 sm:mb-4">Instant Withdrawal</h3>
+                      <h3 className="text-xl sm:text-2xl font-black text-gray-900 mb-3 sm:mb-4">
+                        Instant Withdrawal
+                      </h3>
                       <p className="text-sm sm:text-base text-gray-600 font-medium leading-relaxed">
-                        Withdraw your earnings instantly to JazzCash or EasyPaisa - no waiting, no delays
+                        Withdraw your earnings instantly to JazzCash or
+                        EasyPaisa - no waiting, no delays
                       </p>
                     </div>
                     <div className="mt-4 sm:mt-6 inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm sm:text-base">
@@ -267,7 +303,11 @@ export default function ICLFinanceLanding() {
         </section>
 
         {/* Modern Daily Withdrawal Highlight Section */}
-        <section className={`py-12 sm:py-16 md:py-20 px-4 transition-all duration-1000 delay-700 transform ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+        <section
+          className={`py-12 sm:py-16 md:py-20 px-4 transition-all duration-1000 delay-700 transform ${
+            isLoaded ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+          }`}
+        >
           <div className="max-w-5xl mx-auto">
             <div className="bg-gradient-to-br from-emerald-600 via-green-600 to-emerald-700 rounded-2xl sm:rounded-3xl p-6 sm:p-10 md:p-12 lg:p-16 text-white shadow-2xl relative overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 sm:w-64 sm:h-64 bg-white/10 rounded-full -mr-16 sm:-mr-32 -mt-16 sm:-mt-32"></div>
@@ -291,18 +331,30 @@ export default function ICLFinanceLanding() {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-8 sm:mb-10 max-w-4xl mx-auto">
                   <div className="bg-white/10 backdrop-blur-sm rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-white/20">
                     <Smartphone className="w-6 h-6 sm:w-8 sm:h-8 mb-2 sm:mb-3 mx-auto" />
-                    <h3 className="font-bold text-base sm:text-lg mb-1 sm:mb-2">JazzCash Support</h3>
-                    <p className="text-sm sm:text-base text-emerald-100">Instant transfers to your JazzCash account</p>
+                    <h3 className="font-bold text-base sm:text-lg mb-1 sm:mb-2">
+                      JazzCash Support
+                    </h3>
+                    <p className="text-sm sm:text-base text-emerald-100">
+                      Instant transfers to your JazzCash account
+                    </p>
                   </div>
                   <div className="bg-white/10 backdrop-blur-sm rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-white/20">
                     <Smartphone className="w-6 h-6 sm:w-8 sm:h-8 mb-2 sm:mb-3 mx-auto" />
-                    <h3 className="font-bold text-base sm:text-lg mb-1 sm:mb-2">EasyPaisa Support</h3>
-                    <p className="text-sm sm:text-base text-emerald-100">Quick withdrawals to EasyPaisa wallet</p>
+                    <h3 className="font-bold text-base sm:text-lg mb-1 sm:mb-2">
+                      EasyPaisa Support
+                    </h3>
+                    <p className="text-sm sm:text-base text-emerald-100">
+                      Quick withdrawals to EasyPaisa wallet
+                    </p>
                   </div>
                   <div className="bg-white/10 backdrop-blur-sm rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-white/20">
                     <DollarSign className="w-6 h-6 sm:w-8 sm:h-8 mb-2 sm:mb-3 mx-auto" />
-                    <h3 className="font-bold text-base sm:text-lg mb-1 sm:mb-2">USDT Support</h3>
-                    <p className="text-sm sm:text-base text-emerald-100">Cryptocurrency withdrawals available</p>
+                    <h3 className="font-bold text-base sm:text-lg mb-1 sm:mb-2">
+                      USDT Support
+                    </h3>
+                    <p className="text-sm sm:text-base text-emerald-100">
+                      Cryptocurrency withdrawals available
+                    </p>
                   </div>
                 </div>
 
@@ -328,7 +380,11 @@ export default function ICLFinanceLanding() {
         </section>
 
         {/* Modern Referral System Section */}
-        <section className={`py-12 sm:py-16 md:py-20 px-4 bg-gradient-to-br from-gray-50 to-white transition-all duration-1000 delay-900 transform ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+        <section
+          className={`py-12 sm:py-16 md:py-20 px-4 bg-gradient-to-br from-gray-50 to-white transition-all duration-1000 delay-900 transform ${
+            isLoaded ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+          }`}
+        >
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-8 sm:mb-10 md:mb-12">
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 mb-4 sm:mb-6 px-2">
@@ -348,12 +404,17 @@ export default function ICLFinanceLanding() {
                       <Users className="w-6 h-6 sm:w-8 sm:h-8 text-emerald-600" />
                     </div>
                     <div>
-                      <h3 className="text-xl sm:text-2xl font-black text-gray-900">Work Independently</h3>
-                      <p className="text-sm sm:text-base text-gray-600 font-medium">No referrals required</p>
+                      <h3 className="text-xl sm:text-2xl font-black text-gray-900">
+                        Work Independently
+                      </h3>
+                      <p className="text-sm sm:text-base text-gray-600 font-medium">
+                        No referrals required
+                      </p>
                     </div>
                   </div>
                   <p className="text-sm sm:text-base text-gray-700 font-medium leading-relaxed mb-4 sm:mb-6">
-                    Start earning immediately without referring anyone. Focus on your own investments and receive daily withdrawals.
+                    Start earning immediately without referring anyone. Focus on
+                    your own investments and receive daily withdrawals.
                   </p>
                   <div className="flex items-center gap-2 text-emerald-600 font-semibold text-sm sm:text-base">
                     <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
@@ -369,24 +430,40 @@ export default function ICLFinanceLanding() {
                       <Gift className="w-6 h-6 sm:w-8 sm:h-8 text-amber-600" />
                     </div>
                     <div>
-                      <h3 className="text-xl sm:text-2xl font-black text-gray-900">Bonus Earnings</h3>
-                      <p className="text-sm sm:text-base text-gray-600 font-medium">Optional referral rewards</p>
+                      <h3 className="text-xl sm:text-2xl font-black text-gray-900">
+                        Bonus Earnings
+                      </h3>
+                      <p className="text-sm sm:text-base text-gray-600 font-medium">
+                        Optional referral rewards
+                      </p>
                     </div>
                   </div>
                   <div className="space-y-3 sm:space-y-4">
                     <div className="bg-amber-50 p-3 sm:p-4 rounded-xl border border-amber-200">
                       <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
-                        <span className="text-amber-600 font-bold text-base sm:text-lg">🎁</span>
-                        <span className="font-bold text-gray-900 text-sm sm:text-base">10% Instant Bonus</span>
+                        <span className="text-amber-600 font-bold text-base sm:text-lg">
+                          🎁
+                        </span>
+                        <span className="font-bold text-gray-900 text-sm sm:text-base">
+                          10% Instant Bonus
+                        </span>
                       </div>
-                      <p className="text-gray-700 text-xs sm:text-sm">Get 10% immediately when someone joins with your link</p>
+                      <p className="text-gray-700 text-xs sm:text-sm">
+                        Get 10% immediately when someone joins with your link
+                      </p>
                     </div>
                     <div className="bg-amber-50 p-3 sm:p-4 rounded-xl border border-amber-200">
                       <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
-                        <span className="text-amber-600 font-bold text-base sm:text-lg">💰</span>
-                        <span className="font-bold text-gray-900 text-sm sm:text-base">8% Daily Commission</span>
+                        <span className="text-amber-600 font-bold text-base sm:text-lg">
+                          💰
+                        </span>
+                        <span className="font-bold text-gray-900 text-sm sm:text-base">
+                          8% Daily Commission
+                        </span>
                       </div>
-                      <p className="text-gray-700 text-xs sm:text-sm">Receive 8% of their daily earnings every day</p>
+                      <p className="text-gray-700 text-xs sm:text-sm">
+                        Receive 8% of their daily earnings every day
+                      </p>
                     </div>
                   </div>
                 </CardContent>
@@ -396,7 +473,11 @@ export default function ICLFinanceLanding() {
         </section>
 
         {/* Modern WhatsApp Community Section */}
-        <section className={`py-12 sm:py-16 md:py-20 px-4 transition-all duration-1000 delay-1100 transform ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+        <section
+          className={`py-12 sm:py-16 md:py-20 px-4 transition-all duration-1000 delay-1100 transform ${
+            isLoaded ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+          }`}
+        >
           <div className="max-w-5xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 mb-6 sm:mb-8 px-2">
               <BsWhatsapp className="w-8 h-8 sm:w-10 sm:h-10 inline-block mr-2 sm:mr-4 text-emerald-600" />
@@ -404,7 +485,8 @@ export default function ICLFinanceLanding() {
             </h2>
 
             <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-8 sm:mb-10 md:mb-12 max-w-3xl mx-auto px-2">
-              Connect with our team, get real-time updates, and see daily payment proofs from thousands of active members
+              Connect with our team, get real-time updates, and see daily
+              payment proofs from thousands of active members
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 mb-8 sm:mb-10 md:mb-12">
@@ -412,24 +494,36 @@ export default function ICLFinanceLanding() {
                 <div className="w-12 h-12 sm:w-16 sm:h-16 bg-emerald-100 rounded-xl sm:rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4">
                   <Users className="w-6 h-6 sm:w-8 sm:h-8 text-emerald-600" />
                 </div>
-                <h3 className="font-bold text-lg sm:text-xl text-gray-900 mb-1 sm:mb-2">10,000+ Members</h3>
-                <p className="text-sm sm:text-base text-gray-600">Active community of successful investors</p>
+                <h3 className="font-bold text-lg sm:text-xl text-gray-900 mb-1 sm:mb-2">
+                  10,000+ Members
+                </h3>
+                <p className="text-sm sm:text-base text-gray-600">
+                  Active community of successful investors
+                </p>
               </div>
 
               <div className="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 shadow-lg border border-emerald-100">
                 <div className="w-12 h-12 sm:w-16 sm:h-16 bg-emerald-100 rounded-xl sm:rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4">
                   <Shield className="w-6 h-6 sm:w-8 sm:h-8 text-emerald-600" />
                 </div>
-                <h3 className="font-bold text-lg sm:text-xl text-gray-900 mb-1 sm:mb-2">Official Group</h3>
-                <p className="text-sm sm:text-base text-gray-600">Verified by ICL Finance team</p>
+                <h3 className="font-bold text-lg sm:text-xl text-gray-900 mb-1 sm:mb-2">
+                  Official Group
+                </h3>
+                <p className="text-sm sm:text-base text-gray-600">
+                  Verified by ICL Finance team
+                </p>
               </div>
 
               <div className="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 shadow-lg border border-emerald-100 sm:col-span-2 md:col-span-1">
                 <div className="w-12 h-12 sm:w-16 sm:h-16 bg-emerald-100 rounded-xl sm:rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4">
                   <Clock className="w-6 h-6 sm:w-8 sm:h-8 text-emerald-600" />
                 </div>
-                <h3 className="font-bold text-lg sm:text-xl text-gray-900 mb-1 sm:mb-2">24/7 Support</h3>
-                <p className="text-sm sm:text-base text-gray-600">Round-the-clock assistance available</p>
+                <h3 className="font-bold text-lg sm:text-xl text-gray-900 mb-1 sm:mb-2">
+                  24/7 Support
+                </h3>
+                <p className="text-sm sm:text-base text-gray-600">
+                  Round-the-clock assistance available
+                </p>
               </div>
             </div>
 
@@ -453,7 +547,11 @@ export default function ICLFinanceLanding() {
         </section>
 
         {/* Modern Footer / Disclaimer Section */}
-        <footer className={`py-10 sm:py-12 px-4 bg-gray-900 text-white transition-all duration-1000 delay-1300 transform ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+        <footer
+          className={`py-10 sm:py-12 px-4 bg-gray-900 text-white transition-all duration-1000 delay-1300 transform ${
+            isLoaded ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+          }`}
+        >
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-6 sm:mb-8">
               <div className="w-12 h-12 sm:w-16 sm:h-16 bg-emerald-600 rounded-xl sm:rounded-2xl flex items-center justify-center mx-auto mb-4 sm:mb-6">
@@ -463,12 +561,18 @@ export default function ICLFinanceLanding() {
               <div className="bg-amber-600/20 border border-amber-600/50 rounded-xl sm:rounded-2xl p-5 sm:p-6 mb-6 sm:mb-8 max-w-3xl mx-auto backdrop-blur-sm">
                 <div className="flex items-center justify-center gap-2 sm:gap-3 mb-2 sm:mb-3">
                   <Shield className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 flex-shrink-0" />
-                  <h3 className="text-amber-400 font-bold text-lg sm:text-xl">Important Notice</h3>
+                  <h3 className="text-amber-400 font-bold text-lg sm:text-xl">
+                    Important Notice
+                  </h3>
                 </div>
                 <p className="text-sm sm:text-base text-gray-300 font-medium leading-relaxed">
-                  This is the <strong className="text-white">official ICL Finance WhatsApp group</strong>.
-                  Beware of fake groups and individuals claiming to represent us.
-                  Only join through the official link provided on this website.
+                  This is the{" "}
+                  <strong className="text-white">
+                    official ICL Finance WhatsApp group
+                  </strong>
+                  . Beware of fake groups and individuals claiming to represent
+                  us. Only join through the official link provided on this
+                  website.
                 </p>
               </div>
 
@@ -487,13 +591,23 @@ export default function ICLFinanceLanding() {
 
       <style jsx>{`
         @keyframes pulse {
-          0%, 100% { opacity: 0.15; }
-          50% { opacity: 0.25; }
+          0%,
+          100% {
+            opacity: 0.15;
+          }
+          50% {
+            opacity: 0.25;
+          }
         }
 
         @keyframes gradient {
-          0%, 100% { background-position: 0% 50%; }
-          50% { background-position: 100% 50%; }
+          0%,
+          100% {
+            background-position: 0% 50%;
+          }
+          50% {
+            background-position: 100% 50%;
+          }
         }
 
         .animation-delay-2000 {
@@ -510,5 +624,5 @@ export default function ICLFinanceLanding() {
         }
       `}</style>
     </div>
-  )
+  );
 }

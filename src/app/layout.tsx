@@ -18,13 +18,10 @@ export const metadata: Metadata = {
   description: "ICL FINANCE",
   keywords: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
   authors: [{ name: "ICL FINANCE Team" }],
-  icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
-  },
   openGraph: {
     title: "ICL FINANCE",
     description: "ICL FINANCE",
-    url: "https://chat.z.ai",
+    url: "https://icl.finance",
     siteName: "icl.finance",
     type: "website",
   },
